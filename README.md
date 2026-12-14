@@ -4,7 +4,7 @@
 [![rank](https://make.fun/badge/u-jackxyz72-taste-of-home-one-line-one-trick-510c45f4/WET1AND/makefun-taste-of-home/rank.svg)](https://make.fun/bounty/u-jackxyz72-taste-of-home-one-line-one-trick-510c45f4/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-jackxyz72-taste-of-home-one-line-one-trick-510c45f4)
 [![reward](https://make.fun/badge/u-jackxyz72-taste-of-home-one-line-one-trick-510c45f4/WET1AND/makefun-taste-of-home/reward.svg)](https://make.fun/bounty/u-jackxyz72-taste-of-home-one-line-one-trick-510c45f4?utm_source=github&utm_medium=readme&utm_campaign=u-jackxyz72-taste-of-home-one-line-one-trick-510c45f4)
 
-Grandma's congee with one timed trick: a beaten egg stirred in off the heat, silky and sick-day warm.
+Dad's tomato eggs with one trick: 1 tsp sugar last for glossy, sweet Sunday-lunch warmth.
 
 ## Run it
 
